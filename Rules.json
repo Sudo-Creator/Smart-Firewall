@@ -1,0 +1,35 @@
+[
+ {
+  "id": 1,
+  "name": "Blocking-Malicious-IP",
+  "direction": "inbound",
+  "action": "block",
+  "source": "192.168.1.10",
+  "priority": 1,
+  "destination": "any",
+  "port": "any",
+  "protocol": "any"
+ },
+ { 
+  "id": 2,
+  "name": "Allow-Web-Traffic",
+  "source": "any",
+  "direction": "inbound",
+  "destination": "any",
+  "action": "allow",
+  "port": 80,
+  "protocol": "tcp",
+  "priority": 2
+ },
+ {
+  "id": 3,
+  "name": "Default-Deny",
+  "source": "any",
+  "direction": "any",
+  "destination": "any",
+  "action": "block",
+  "port": "any",
+  "protocol": "any",
+  "priority": 999
+ }
+]
